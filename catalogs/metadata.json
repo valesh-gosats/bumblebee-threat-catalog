@@ -1,22 +1,23 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-07-29T04:17:18Z",
+  "generated_at": "2026-12-26T17:58:50Z",
   "source": {
     "name": "OpenSSF malicious-packages",
     "repository": "https://github.com/ossf/malicious-packages",
-    "ref": "e59019f82a7dc3cbfe0d0d8eb34849721517444a"
+    "ref": "2a44cb007669a2add32ab181173b836559675f38"
   },
   "stats": {
-    "scanned_files": 232428,
-    "scanned_records": 232428,
-    "emitted_entries": 28079,
-    "skipped_unsupported_ecosystem": 810,
-    "skipped_missing_versions": 203538,
+    "scanned_files": 243616,
+    "scanned_records": 243616,
+    "emitted_entries": 36379,
+    "skipped_unsupported_ecosystem": 843,
+    "skipped_missing_versions": 206393,
     "skipped_missing_package": 1,
     "ecosystems": {
-      "npm": 19384,
-      "pypi": 5183,
-      "rubygems": 3512
+      "go": 1,
+      "npm": 26102,
+      "pypi": 5908,
+      "rubygems": 4368
     }
   },
   "generator": {
